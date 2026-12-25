@@ -1,0 +1,27 @@
+# Environments & secrets (never commit personal emails or passwords)
+.env
+.env.*
+!.env.example
+backend/.env
+backend/.env.*
+!backend/.env.example
+
+# Python & DB
+__pycache__/
+*.pyc
+*.pyo
+*.db
+*.db-wal
+*.db-shm
+*.sqlite*
+backend/.venv/
+backend/storage/
+
+# Frontend
+frontend/node_modules/
+frontend/dist/
+
+# OS / Logs
+.DS_Store
+Thumbs.db
+*.log

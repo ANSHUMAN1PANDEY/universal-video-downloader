@@ -1,0 +1,20 @@
+# Universal Video Downloader (UVD) — Server-Side Domain & URL Blocklist
+# Changes to this file take effect immediately without restarting the server.
+# Add one domain (e.g. example.com) or full URL/path pattern per line.
+# Lines starting with # are ignored.
+
+# DRM / Subscription Platforms (prohibited by Terms & Copyright law)
+netflix.com
+primevideo.com
+amazon.com/gp/video
+hotstar.com
+disneyplus.com
+spotify.com
+hulu.com
+max.com
+hbomax.com
+tv.apple.com
+crunchyroll.com
+jiocinema.com
+sonyliv.com
+zee5.com
